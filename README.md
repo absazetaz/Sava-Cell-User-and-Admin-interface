@@ -49,10 +49,6 @@ Database dibuat otomatis saat pertama kali aplikasi dijalankan.
 
 Akun ini hanya untuk demo di komputer lokal. Segera ubah password bawaan setelah login, dan jangan menayangkan aplikasi ke internet dengan password bawaan.
 
-## Hak akses
-- **Admin dan kasir:** dashboard, kasir (POS), dan pelanggan.
-- **Khusus admin:** laporan, produk, bahan baku, dan pegawai.
-
 ## Tema tampilan
 Gunakan tombol **Tema terang / Tema gelap** di navbar atau header untuk mengganti tema. Pilihan tersimpan di browser dan digunakan pada halaman publik, login, admin, serta kasir.
 
